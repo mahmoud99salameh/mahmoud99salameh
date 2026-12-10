@@ -1,6 +1,6 @@
-<!-- Header Banner -->
+<!-- Header Banner (Hosted directly in repo — fast & never breaks) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210&section=header&text=Mahmoud%20Salameh&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%26%20AI%20Automation%20%7C%20IT%20Solutions%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" alt="Mahmoud Salameh Banner" />
+  <img src="./banner.svg" alt="Mahmoud Salameh — Software Engineer & AI Automation" width="100%" />
 </p>
 
 <!-- Contact & Portfolio Badges -->
@@ -36,26 +36,26 @@ I'm **Mahmoud Salameh**, a **Software Engineer & AI Automation Developer** based
 
 **Languages & Frameworks**
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
 </p>
 
 **AI, Automation & Cloud / DevOps**
 <p>
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Codemagic%20CI%2FCD-0052FF?style=flat-square&logo=codemagic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dynamics%20365%20BC-002050?style=flat-square&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle%20NetSuite-F80000?style=flat-square&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp API" />
+  <img src="https://img.shields.io/badge/Codemagic%20CI%2FCD-0052FF?style=flat-square&logo=codemagic&logoColor=white" alt="Codemagic" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft 365" />
+  <img src="https://img.shields.io/badge/Dynamics%20365%20BC-002050?style=flat-square&logo=microsoft&logoColor=white" alt="Dynamics 365 BC" />
+  <img src="https://img.shields.io/badge/Oracle%20NetSuite-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle NetSuite" />
 </p>
 
 ---
@@ -72,12 +72,7 @@ I'm **Mahmoud Salameh**, a **Software Engineer & AI Automation Developer** based
 
 ---
 
-### GitHub Activity & Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahmoud99salameh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud99salameh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</p>
+### GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mahmoud99salameh&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
